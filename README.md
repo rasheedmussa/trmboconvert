@@ -1,4 +1,4 @@
-# TemboConver
+# TemboConvert
 
 TemboConver ni desktop app ya Windows kwa batch video compression. Inachagua folder lenye video, inaonyesha taarifa za kila file, kisha inatumia FFmpeg ku-convert video zote kwenda MP4 zikiwa na majina `1.mp4`, `2.mp4`, `3.mp4` na kuendelea.
 
